@@ -1,0 +1,3 @@
+# Die Tor macht weit
+
+Advent lädt ein, dem großen Gott näherzukommen. Aber steht da nicht manches im Weg? Was, wenn die Tür zu bleibt? Wer ist drin und wer ist draußen? Und dann, stell dir vor, die Tür geht auf...
