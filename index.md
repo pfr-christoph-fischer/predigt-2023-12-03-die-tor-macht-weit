@@ -10,9 +10,9 @@ series: Advent 2023
 summary: "Advent lädt ein, dem großen Gott näherzukommen. Aber steht da nicht manches im Weg? Was, wenn die Tür zu bleibt? Wer ist drin und wer ist draußen? Und dann, stell dir vor, die Tür geht auf..."
 source: pfarrplaner
 source_id: "7@planer.pfarr.tools"
-cover: cover.
+cover: die-tor-macht-weit.jpg
 cover_alt: "Titelbild zur Predigt \"Die Tor macht weit\"."
-audio: audio.mp3
+audio: die-tor-macht-weit.mp3
 audio_duration: "19:26"
 legacy_id: 408
 events:
